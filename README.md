@@ -2,7 +2,9 @@
 
 iOS 日期时间选择器，支持 UIKit 页面内嵌、底部弹层和 SwiftUI。与 `JWTextPickerKit` 共用同一套 [API 公约](API_CONVENTIONS.md)。
 
-**环境要求**　iOS 15+。Swift 5.10（Xcode 15.3+）或 Swift 6（Xcode 16+）。
+**环境要求**　iOS 15+。Swift 6（Xcode 16+）。
+
+2.0 起库目标使用 Swift 6。使用 Xcode 16 或更新版本时，业务 App target 仍可使用 Swift 5 语言模式。
 
 ## 安装
 
@@ -14,7 +16,7 @@ iOS 日期时间选择器，支持 UIKit 页面内嵌、底部弹层和 SwiftUI�
 https://gitee.com/jw10126121/JWDatePickerKit.git
 ```
 
-版本选择 `1.2.0` 或更新版本。产品按用途选择：
+版本选择 `2.0.0` 或更新版本。产品按用途选择：
 
 | 用法 | 产品 | 导入模块 |
 | --- | --- | --- |
@@ -26,7 +28,7 @@ https://gitee.com/jw10126121/JWDatePickerKit.git
 也可在 `Package.swift` 中声明依赖，再为应用 target 添加对应产品。
 
 ```swift
-.package(url: "https://gitee.com/jw10126121/JWDatePickerKit.git", from: "1.2.0")
+.package(url: "https://gitee.com/jw10126121/JWDatePickerKit.git", from: "2.0.0")
 // UIKit
 .product(name: "JWDatePickerKit", package: "jwdatepickerkit")
 // SwiftUI
@@ -43,12 +45,10 @@ use_frameworks!
 
 target 'YourApp' do
   # UIKit
-  pod 'JWDatePickerKit', '~> 1.2'
+  pod 'JWDatePickerKit', '~> 2.0'
   # SwiftUI 按需添加，会引入 UIKit 弹层。
-  # pod 'JWDatePickerKit/SwiftUI', '~> 1.2'
+  # pod 'JWDatePickerKit/SwiftUI', '~> 2.0'
 
-  # 使用 Xcode 15 时取消下一行的注释
-  # supports_swift_versions '~> 5.0'
 end
 ```
 

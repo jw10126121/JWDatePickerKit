@@ -1,13 +1,13 @@
 PODS:
-  - JWDatePickerKit/Content (1.2.0):
+  - JWDatePickerKit/Content (2.0.0):
     - JWDatePickerKit/Core
-  - JWDatePickerKit/Controller (1.2.0):
+  - JWDatePickerKit/Controller (2.0.0):
     - JWDatePickerKit/Content
-    - JWDialogManager (~> 0.1.3)
-  - JWDatePickerKit/Core (1.2.0)
-  - JWDatePickerKit/SwiftUI (1.2.0):
+    - JWDialogManager (~> 0.2.0)
+  - JWDatePickerKit/Core (2.0.0)
+  - JWDatePickerKit/SwiftUI (2.0.0):
     - JWDatePickerKit/Controller
-  - JWDialogManager (0.1.3)
+  - JWDialogManager (0.2.0)
 
 DEPENDENCIES:
   - JWDatePickerKit/SwiftUI (from `./`)
@@ -20,9 +20,9 @@ EXTERNAL SOURCES:
     :path: "../JWDialogManager"
 
 SPEC CHECKSUMS:
-  JWDatePickerKit: 181b6cfc5f3e5cbeae61674a01b319dc81fb74f4
-  JWDialogManager: 36a8f1db399ed644a1d880338d277d29539d0de3
+  JWDatePickerKit: 335c82715e0406be243ad137ddcca7f73b049bf6
+  JWDialogManager: 33a88a135d55d03a94394669bb2ac7676bbe9484
 
-PODFILE CHECKSUM: bc3a903103999c5ba2414da0f5a5c71f76a73f34
+PODFILE CHECKSUM: 703833293a33971755ccc408076a468a33a2bfc4
 
 COCOAPODS: 1.17.0

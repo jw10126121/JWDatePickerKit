@@ -822,9 +822,46 @@
 			};
 			name = Release;
 		};
-		2F5601DF92E7348ED1E2D81EB3A5762E /* Debug */ = {
+		321FA2BFE02F097E975B59ABB9A2761E /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 11E3A3DB03D5894B8970EFA86DB4A09A /* JWDialogManager.debug.xcconfig */;
+			baseConfigurationReference = 20EA96515A007C8839BE4C59ED2DA344 /* JWDatePickerKit.release.xcconfig */;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/JWDatePickerKit/JWDatePickerKit-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/JWDatePickerKit/JWDatePickerKit-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/JWDatePickerKit/JWDatePickerKit.modulemap";
+				PRODUCT_MODULE_NAME = JWDatePickerKit;
+				PRODUCT_NAME = JWDatePickerKit;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		3BDA3CB0EB5614DF878FD6A500F2C9CE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6D78013AE5E20FBA1FEDB5154ECF3955 /* JWDialogManager.release.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -851,12 +888,13 @@
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
 				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Debug;
+			name = Release;
 		};
 		4D41CDAAC896D2E5A4B7BAC222C20A35 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -894,9 +932,9 @@
 			};
 			name = Debug;
 		};
-		535F3670B796FA05E53A5E6F884FF751 /* Release */ = {
+		66643C683B1A30AF698691A0AFC0A0A0 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 20EA96515A007C8839BE4C59ED2DA344 /* JWDatePickerKit.release.xcconfig */;
+			baseConfigurationReference = EA5FF8B6821C8129BFB213D2E8FC0E36 /* JWDatePickerKit.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -923,13 +961,12 @@
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
 				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
 			};
-			name = Release;
+			name = Debug;
 		};
 		8696A54FFF9DF857AFD1FF87DC3C8D08 /* Debug */ = {
 			isa = XCBuildConfiguration;
@@ -1132,45 +1169,26 @@
 			};
 			name = Release;
 		};
-		D4F2C4730D71BB6A0CAB99C521B7A4BF /* Debug */ = {
+		E5D35CA0C4D1D5F9B24EABD3B54A5CB9 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = EA5FF8B6821C8129BFB213D2E8FC0E36 /* JWDatePickerKit.debug.xcconfig */;
 			buildSettings = {
-				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
-				CLANG_ENABLE_OBJC_WEAK = NO;
-				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
-				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				ENABLE_MODULE_VERIFIER = NO;
-				ENABLE_USER_SCRIPT_SANDBOXING = NO;
-				GCC_PREFIX_HEADER = "Target Support Files/JWDatePickerKit/JWDatePickerKit-prefix.pch";
-				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = "Target Support Files/JWDatePickerKit/JWDatePickerKit-Info.plist";
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				CODE_SIGNING_ALLOWED = NO;
+				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/JWDatePickerKit";
+				IBSC_MODULE = JWDatePickerKit;
+				INFOPLIST_FILE = "Target Support Files/JWDatePickerKit/ResourceBundle-JWDatePickerKit-JWDatePickerKit-Info.plist";
 				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
-				MODULEMAP_FILE = "Target Support Files/JWDatePickerKit/JWDatePickerKit.modulemap";
-				PRODUCT_MODULE_NAME = JWDatePickerKit;
 				PRODUCT_NAME = JWDatePickerKit;
 				SDKROOT = iphoneos;
 				SKIP_INSTALL = YES;
-				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
-				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
+				WRAPPER_EXTENSION = bundle;
 			};
 			name = Debug;
 		};
-		DC974E26A1B9319383E8F95E4E1BC041 /* Release */ = {
+		EB73FCCC68752C882FDE3DCBA9C3AC31 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 6D78013AE5E20FBA1FEDB5154ECF3955 /* JWDialogManager.release.xcconfig */;
+			baseConfigurationReference = 11E3A3DB03D5894B8970EFA86DB4A09A /* JWDialogManager.debug.xcconfig */;
 			buildSettings = {
 				ARCHS = "$(ARCHS_STANDARD_64_BIT)";
 				CLANG_ENABLE_OBJC_WEAK = NO;
@@ -1197,28 +1215,10 @@
 				SKIP_INSTALL = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
 				SWIFT_INSTALL_OBJC_HEADER = YES;
-				SWIFT_VERSION = 5.0;
+				SWIFT_VERSION = 6.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				VALIDATE_PRODUCT = YES;
 				VERSIONING_SYSTEM = "apple-generic";
 				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		E5D35CA0C4D1D5F9B24EABD3B54A5CB9 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			baseConfigurationReference = EA5FF8B6821C8129BFB213D2E8FC0E36 /* JWDatePickerKit.debug.xcconfig */;
-			buildSettings = {
-				CODE_SIGNING_ALLOWED = NO;
-				CONFIGURATION_BUILD_DIR = "$(BUILD_DIR)/$(CONFIGURATION)$(EFFECTIVE_PLATFORM_NAME)/JWDatePickerKit";
-				IBSC_MODULE = JWDatePickerKit;
-				INFOPLIST_FILE = "Target Support Files/JWDatePickerKit/ResourceBundle-JWDatePickerKit-JWDatePickerKit-Info.plist";
-				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
-				PRODUCT_NAME = JWDatePickerKit;
-				SDKROOT = iphoneos;
-				SKIP_INSTALL = YES;
-				TARGETED_DEVICE_FAMILY = "1,2";
-				WRAPPER_EXTENSION = bundle;
 			};
 			name = Debug;
 		};
@@ -1274,8 +1274,8 @@
 		3E0411B875516B4281556BA0C1BE10F7 /* Build configuration list for PBXNativeTarget "JWDialogManager" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2F5601DF92E7348ED1E2D81EB3A5762E /* Debug */,
-				DC974E26A1B9319383E8F95E4E1BC041 /* Release */,
+				EB73FCCC68752C882FDE3DCBA9C3AC31 /* Debug */,
+				3BDA3CB0EB5614DF878FD6A500F2C9CE /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
@@ -1283,8 +1283,8 @@
 		431FBC16D4F7AD6035D4173058575C69 /* Build configuration list for PBXNativeTarget "JWDatePickerKit" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				D4F2C4730D71BB6A0CAB99C521B7A4BF /* Debug */,
-				535F3670B796FA05E53A5E6F884FF751 /* Release */,
+				66643C683B1A30AF698691A0AFC0A0A0 /* Debug */,
+				321FA2BFE02F097E975B59ABB9A2761E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

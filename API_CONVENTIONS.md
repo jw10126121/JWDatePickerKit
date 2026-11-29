@@ -65,7 +65,7 @@ SwiftUI 内联视图在用户选择后更新绑定，弹层在确认后写回绑
 
 ## 安装与导入
 
-最低系统版本为 iOS 15。SwiftPM 提供 Swift 5.10 和 Swift 6 清单。
+最低系统版本为 iOS 15。库目标使用 Swift 6，构建工具链需要 Xcode 16 或更新版本。同一工具链下，业务 App target 可以使用 Swift 5 语言模式。
 
 | 分发方式 | 产品或子模块 | 能力与导入 |
 | --- | --- | --- |
@@ -78,7 +78,7 @@ SwiftUI 内联视图在用户选择后更新绑定，弹层在确认后写回绑
 | SwiftPM | `JWDatePickerKitSwiftUI`、`JWTextPickerKitSwiftUI` | 包含 SwiftUI 内联和弹层，导入主模块及对应扩展模块 |
 | SwiftPM | `JWTextPickerKitRxSwift` | 文本 RxSwift 弹层，导入 `JWTextPickerKit`、`JWTextPickerKitRxSwift` 和 `RxSwift` |
 
-所有带 UIKit 弹层的产品使用 `JWDialogManager` 0.1.3 或以上且低于 0.2.0。CocoaPods 的 `Core` 和 `Content` 可单独集成。
+所有带 UIKit 弹层的产品使用 `JWDialogManager` 0.2.0 或以上且低于 0.3.0。CocoaPods 的 `Core` 和 `Content` 可单独集成。
 
 ## 兼容入口
 

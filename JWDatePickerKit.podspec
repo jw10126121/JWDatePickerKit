@@ -8,7 +8,7 @@
 
 Pod::Spec.new do |s|
     s.name             = 'JWDatePickerKit'
-    s.version          = '1.2.0'
+    s.version          = '2.0.0'
     s.summary          = 'JWDatePickerKit.时间选择控件'
     s.homepage         = 'https://gitee.com/jw10126121/JWDatePickerKit'
     s.license          = { :type => 'MIT', :file => 'LICENSE' }
@@ -18,7 +18,7 @@ Pod::Spec.new do |s|
     
     s.ios.deployment_target = '15.0'
     
-    s.swift_versions = ['5.0', '6.0']
+    s.swift_versions = ['6.0']
     s.default_subspecs = 'Controller'
 
     # 与 JWTextPickerKit 对齐的公共子模块命名。
@@ -45,7 +45,7 @@ Pod::Spec.new do |s|
     s.subspec 'Controller' do |controller|
         controller.source_files = 'JWDatePickerKit/Classes/JWDatePickerViewController.swift'
         controller.dependency 'JWDatePickerKit/Content'
-        controller.dependency 'JWDialogManager', '~> 0.1.3'
+        controller.dependency 'JWDialogManager', '~> 0.2.0'
     end
 
 end

@@ -1,4 +1,4 @@
-// swift-tools-version: 5.10
+// swift-tools-version: 6.0
 import PackageDescription
 
 let package = Package(
@@ -14,7 +14,7 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://gitee.com/jw10126121/JWDialogManager.git",
-            .upToNextMinor(from: "0.1.3")
+            .upToNextMinor(from: "0.2.0")
         )
     ],
     targets: [
@@ -39,5 +39,5 @@ let package = Package(
             path: "JWDatePickerKit/SwiftUI"
         )
     ],
-    swiftLanguageVersions: [.v5]
+    swiftLanguageModes: [.v6]
 )
